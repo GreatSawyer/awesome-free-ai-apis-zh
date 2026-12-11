@@ -1,0 +1,65 @@
+[
+  {
+    "need": "最好的全能选手（长上下文、图像）",
+    "provider": "Google AI Studio",
+    "signup": "无需信用卡",
+    "limits": "⏱️ 因模型而异（每个模型的限额现在只在 AI Studio 里显示） | 📅 因模型而异（显示在 AI Studio）。免费：Gemini 4 Hydrogen、Gemini……",
+    "models": "Gemini 3.8 Flash, Gemini 3 Flash Preview, Gemini 3.1 Flash-Lite"
+  },
+  {
+    "need": "响应最快",
+    "provider": "Groq",
+    "signup": "无需信用卡",
+    "limits": "⏱️ 30 RPM；多数对话模型 8K TPM（因模型而异） | 📅 gpt-oss / Qwen 上每天 1,000 次请求、每天 20 万 token（因模型而…",
+    "models": "GPT-OSS 120B, Qwen3.8 27B, GPT-OSS 20B"
+  },
+  {
+    "need": "一把密钥后面有很多免费模型",
+    "provider": "OpenRouter",
+    "signup": "无需信用卡",
+    "limits": "⏱️ 每分钟 20 次请求 | 📅 每天 50 次请求（充值 10 美元后最多 1000 次）",
+    "models": "Gemma 4 31B IT, Gemma 4 26B A4B IT, Nemotron 3.5 Super VL"
+  },
+  {
+    "need": "大型开源模型（GLM、Mistral Large、Nemotron）",
+    "provider": "NVIDIA NIM",
+    "signup": "手机验证",
+    "limits": "⏱️ 约 40 RPM（因模型而异，未公布）",
+    "models": "GLM-5.3 Flash, Gemma 4 31B IT, MiniMax M3.1 Flash"
+  },
+  {
+    "need": "完全不用账号就能试",
+    "provider": "Kilo AI Gateway",
+    "signup": "无需信用卡",
+    "limits": "⏱️ 免费模型每 IP 每小时 200 次请求（允许匿名） | 📅 仅默认免费模型",
+    "models": "Nemotron 3.5 Super VL, Nemotron 3 Ultra 550B A55B, Nemotron 3.5 Lightning"
+  },
+  {
+    "need": "Claude Code（原生 Anthropic 端点）",
+    "provider": "Z.AI (GLM)",
+    "signup": "邮箱注册",
+    "limits": "⏱️ 约每秒 1 次请求（Flash 模型） | 📅 约每天 1,000 次请求（Flash 档）",
+    "models": "GLM-4.6V-Flash (vision), GLM-4.5-Flash, GLM-4.7-Flash"
+  },
+  {
+    "need": "一个免费方案里同时有文本、图像和语音模型",
+    "provider": "Cloudflare Workers AI",
+    "signup": "无需信用卡",
+    "limits": "⏱️ 因模型而异 | 📅 每天 10,000 neurons",
+    "models": "GPT OSS 120B, Qwen3.8 27B, GLM 4.7 Flash"
+  },
+  {
+    "need": "托管在欧盟",
+    "provider": "OVH AI Endpoints",
+    "signup": "邮箱注册",
+    "limits": "⏱️ 匿名免费为每 IP 每模型 2 RPM；有密钥则为 400 RPM（按量付费…",
+    "models": "GPT OSS 120B, Qwen3.8 27B, Gemma 4 26B A4B"
+  },
+  {
+    "need": "不限量且私密（在你的电脑上跑）",
+    "provider": "Ollama",
+    "signup": "无需信用卡",
+    "limits": "没有限额：上限是你的硬件",
+    "models": "GPT-OSS 120B, Qwen3.8 27B, GPT-OSS 20B"
+  }
+]

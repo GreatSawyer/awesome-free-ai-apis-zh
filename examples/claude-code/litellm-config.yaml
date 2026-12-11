@@ -1,0 +1,45 @@
+# One "free-coder" model backed by several free providers, with automatic failover.
+# Works for Claude Code (Anthropic /v1/messages) and any OpenAI client (/v1/chat/completions).
+#
+#   pip install 'litellm[proxy]'
+#   export GROQ_API_KEY=... GEMINI_API_KEY=... OPENROUTER_API_KEY=... ZAI_API_KEY=...
+#   litellm --config examples/claude-code/litellm-config.yaml --port 4000
+#
+#   export ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_AUTH_TOKEN=sk-local ANTHROPIC_MODEL=free-coder
+#   claude
+#
+# Remove any entry whose key you don't have.
+
+model_list:
+  - model_name: free-coder
+    litellm_params:
+      model: openai/glm-4.7-flash
+      api_base: https://api.z.ai/api/paas/v4
+      api_key: os.environ/ZAI_API_KEY
+  - model_name: free-coder
+    litellm_params:
+      model: groq/openai/gpt-oss-120b
+      api_key: os.environ/GROQ_API_KEY
+  - model_name: free-coder
+    litellm_params:
+      model: gemini/gemini-3.8-flash
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: free-coder
+    litellm_params:
+      model: openrouter/google/gemma-4-31b-it:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # A small, fast model for Claude Code's background tasks (ANTHROPIC_DEFAULT_HAIKU_MODEL=free-fast)
+  - model_name: free-fast
+    litellm_params:
+      model: groq/openai/gpt-oss-20b
+      api_key: os.environ/GROQ_API_KEY
+
+router_settings:
+  routing_strategy: simple-shuffle   # spread load across the free providers
+  num_retries: 2
+  allowed_fails: 1                   # put a provider on cooldown after 1 failure...
+  cooldown_time: 60                  # ...for 60 seconds
+
+litellm_settings:
+  drop_params: true                  # ignore parameters a free provider doesn't support

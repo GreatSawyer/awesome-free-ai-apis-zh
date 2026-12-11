@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Hetzner Inference API",
+    "ended": "2026-12-08",
+    "details": "Hetzner 宣布其免费的 Inference Experiment 于 2026 年 12 月 8 日结束。",
+    "description": "Hetzner（一家大型欧盟云 / 托管公司）运营一个实验性的、兼容 OpenAI 的推理 API，于 2026 年 7 月上线。实验期间不收费，在欧盟服务器上提供 Qwen3.6 35B A3B 和 Qwen3.8 27B（26.2 万上下文，文本和图像）。用普通 Hetzner 账号登录，需要完整的账单信息；多位用户报告创建账号时被要求信用卡（Hetzner 可能会要求信用卡或身份证件来验证新账号），不过推理本身不计费。限额：每把密钥每分钟 10 次请求，以及 400 万输入 / 10 万输出 token。没有 SLA。",
+    "website": "https://experiments.hetzner.com/inference"
+  },
+  {
+    "name": "Arli AI",
+    "ended": "2026-11-28",
+    "details": "定价页现在从每月 15 美元起，没有免费方案。",
+    "description": "面向开源模型及其微调的 OpenAI 兼容推理服务，按月固定收费。0 美元的免费方案只能使用 Qwen3.5-27B-Derestricted，一次一个请求，上下文最多 1.2 万 token。（部分细节来自第三方资料；在依赖这些信息之前，请先核对提供商自己的页面。）",
+    "website": "https://www.arliai.com/pricing"
+  },
+  {
+    "name": "Inferaft",
+    "ended": "2026-11-26",
+    "details": "300 万免费 GLM 5.3 Flash token 的上线赠送已经结束；官方定价页现在说没有免费档，每个模型都需要方案。",
+    "description": "",
+    "website": ""
+  },
+  {
+    "name": "IteraCompute",
+    "ended": "2026-11-25",
+    "details": "免费促销已经结束：官方页面现在这样写，而且 Qwen3.8-27B 已停用。",
+    "description": "IteraCompute 是一个 OpenAI 兼容的推理 API（工具调用、流式输出），运行自托管的 Qwen3.8 27B。作为促销，每个账号每月最多 3000 万 token，每次请求 8,192 个输出 token，每分钟 16 万 token，不需要信用卡（邮箱或 Google 登录）。促销于太平洋时间 2026 年 11 月 24 日 00:00 结束，公司说未充值用户以后的免费访问不作保证，因此应把它当作限时试用。共享容量可能会排队，也没有 SLA；目录里的其余部分是付费的。",
+    "website": "https://iteracompute.com/free/"
+  },
+  {
+    "name": "Ollama Cloud",
+    "ended": "2026-11-21",
+    "details": "",
+    "description": "Ollama 的托管 API，用来在没有 GPU 的情况下运行大型开源模型，CLI 和 API 与本地 Ollama 相同。2026 年 11 月初起，方案为按量付费（订阅 0 美元，按 token 计费）、Pro（每月 20 美元）和 Max（每月 100 美元）；唯一标为免费的云模型是 Reflection 的 Beam（beam:cloud，100 万上下文）。",
+    "website": "https://ollama.com/cloud"
+  },
+  {
+    "name": "Mistral (La Plateforme)",
+    "ended": "2026-11-21",
+    "details": "",
+    "description": "Mistral 的 Experiment 方案。需要选择加入数据训练，并完成手机验证。",
+    "website": "https://console.mistral.ai/"
+  },
+  {
+    "name": "LLM7.io",
+    "ended": "2026-11-21",
+    "details": "",
+    "description": "几乎零摩擦的免费文本生成 API——可以完全不注册、按基础速率使用，也可以用邮箱领一把免费令牌以获得高得多的限额。OpenAI 兼容端点，模型很多，包括 DeepSeek-R1、Qwen 和 Llama。",
+    "website": "https://llm7.io"
+  },
+  {
+    "name": "Onomeo",
+    "ended": "2026-11-04",
+    "details": "Onomeo 的模型目录（onomeo.com/models，2026 年 11 月 4 日）只列出付费模型，并把 free-chat、free-code 和 free-vision 标为已移除。赚到的奖励现在只适用于它的网页聊天。15 个模型改为「不再免费」。",
+    "description": "Onomeo 是一个 OpenAI 兼容的 API 网关和网页聊天，一把密钥大约覆盖 17 个模型。直到 2026 年 10 月下旬，它提供免费 API 模型（free-chat、free-code、free-vision），每 5 小时 30 次调用；11 月初这些被移除，每个 API 模型现在都付费。赚到的奖励仍只适用于网页聊天里的部分模型。保留在此，以便免费模型恢复时对照。",
+    "website": "https://onomeo.com"
+  },
+  {
+    "name": "Nebius (Token Factory)",
+    "ended": "2026-11-04",
+    "details": "Nebius Token Factory 现在需要银行卡才能完成注册，账单文档也不再提到注册试用积分（只剩促销码和需要申请的 Nebius Builder Program）。一位访客于 2026 年 10 月 15 日报告。",
+    "description": "高效的 AI 推理工作室。以较低延迟和有竞争力的价格使用多种开源模型。",
+    "website": "https://tokenfactory.nebius.com/"
+  },
+  {
+    "name": "AI21 Labs",
+    "ended": "2026-11-04",
+    "details": "AI21 于 2026 年 8 月 9 日正式停止 Jamba API、AI21 Maestro API 和 File Library（docs.ai21.com/august-deprecation-notice）。10 美元试用积分不再提供对 Jamba 的 API 访问。",
+    "description": "Jamba 模型家族的创建者，号称首批可用于生产的、基于 Mamba 的 LLM。上下文窗口很大，吞吐很高。新用户曾有 10 美元免费积分。",
+    "website": "https://docs.ai21.com/"
+  },
+  {
+    "name": "Yi AI",
+    "ended": "2026-10-21",
+    "details": "01.AI 于 2026 年 9 月 3 日结束自助 API；API 现在返回 model_service_closed（2026 年 10 月 21 日核验）。",
+    "description": "01.AI 的 Yi 模型（Yi-Large 等）曾通过 01.AI / 零一万物 API 平台提供。01.AI 关闭了自助 API：注册和充值于 2026 年 8 月 3 日停止，API 调用于 2026 年 9 月 3 日结束，退款开放到 2026 年 12 月 3 日。API 现在回答「Model service has been discontinued」。Yi 的开源权重仍在 Hugging Face 上，可以本地使用。",
+    "website": "https://www.01.ai/"
+  },
+  {
+    "name": "Venice.ai",
+    "ended": "2026-10-13",
+    "details": "Venice 的免费方案只包含「API access (pay with credits)」；API 积分来自购买、质押 DIEM 或升级 Pro。来源：venice.ai/pricing、docs.venice.ai/overview/pricing（2026 年 10 月）。",
+    "description": "把隐私放在首位的 AI 推理。Venice 保证 100% 隐私、不记录数据，在去中心化 GPU 节点上运行开源权重模型。",
+    "website": "https://venice.ai/"
+  },
+  {
+    "name": "Together.AI",
+    "ended": "2026-10-13",
+    "details": "Together AI 要求在任何 API 使用之前至少购买 15 美元积分（即使是 0 美元模型），并声明「目前不提供免费试用」。来源：docs.together.ai/docs/billing（2026 年 10 月）。",
+    "description": "Together AI 曾在你存入最低 5 美元后，提供部分研究模型的免费访问，以及对 Llama 4、DeepSeek 和 100 多个开源模型的付费访问。平台专长是高性能推理和微调。",
+    "website": "https://together.ai/"
+  },
+  {
+    "name": "SambaNova Cloud",
+    "ended": "2026-10-13",
+    "details": "SambaNova Cloud 的免费方案现在写着「添加支付方式并购买积分才能发出第一次请求」——不再有 5 美元注册积分。来源：cloud.sambanova.ai/plans（2026 年 10 月）。",
+    "description": "SambaNova Cloud 曾为 Llama 3.1 405B 和 Qwen 2.5 等开源模型提供高速推理，由专门设计的 SN40L 可重构数据流单元（RDU）驱动。速度快，新用户曾有一笔慷慨的免费积分。",
+    "website": "https://cloud.sambanova.ai/"
+  },
+  {
+    "name": "Inference.net",
+    "ended": "2026-10-13",
+    "details": "Inference.net 现在只按量付费（按 token 计费）；官方定价页上没有免费积分或免费模型（2026 年 10 月）。先前列出的模型已不在目录中。",
+    "description": "去中心化 GPU 网络，曾为开源模型提供免费推理。基于分布式算力，免费提供 Llama、DeepSeek 等模型。",
+    "website": "https://inference.net/"
+  },
+  {
+    "name": "Hugging Face Inference",
+    "ended": "2026-10-13",
+    "details": "免费账号不再包含 Inference Providers 积分：官方定价表写着「Free Users | Monthly credits: None | credits purchase required」。需要 PRO（每月 2 美元积分）或预付积分。来源：huggingface.co/docs/inference-providers/pricing（2026 年 10 月）。",
+    "description": "Hugging Face 的无服务器推理 API 让你访问超过 10 万个公开的机器学习模型。它面向原型和测试，不必自己管基础设施就能跑推理。不适合重负载生产，但曾有一笔用于实验的免费额度。",
+    "website": "https://huggingface.co/inference-api/serverless"
+  },
+  {
+    "name": "Grok (xAI)",
+    "ended": "2026-10-13",
+    "details": "xAI 的 API 文档和模型页只列出按 token 的价格；原先每月 25 美元的测试积分已经没有，快速开始也说使用前要充入积分。来源：docs.x.ai（2026 年 10 月）。",
+    "description": "xAI 的 Grok 模型曾有一笔慷慨的免费 API 额度：每月 25 美元免费积分，按月续上。通过 OpenAI 兼容 API 使用 Grok-2 和 Grok-2 Mini。推理强，并带实时知识。",
+    "website": "https://console.x.ai/"
+  },
+  {
+    "name": "DeepSeek",
+    "ended": "2026-10-13",
+    "details": "DeepSeek 的官方定价页只列出按量付费价格，没有注册 token 赠送；旧模型名 deepseek-chat / deepseek-reasoner 已于 2026-07-24 停用。来源：api-docs.deepseek.com（2026 年 10 月）。",
+    "description": "DeepSeek-V3 和 DeepSeek-R1 的创建者，突破性的开源推理模型。新用户曾获得 1000 万免费 token。API 兼容 OpenAI，积分用完后价格很有竞争力。",
+    "website": "https://platform.deepseek.com/"
+  },
+  {
+    "name": "DeepInfra",
+    "ended": "2026-10-13",
+    "details": "DeepInfra：「You have to add a card or pre-pay or you won't be able to use our services.」官方定价页不提供注册积分（2026 年 10 月）。",
+    "description": "性价比高的推理平台，注册曾送 5 美元免费积分。托管 40 多个开源模型，API 兼容 OpenAI。以稳定在线和积分用完后的价格著称。",
+    "website": "https://deepinfra.com/"
+  },
+  {
+    "name": "Glhf.chat",
+    "ended": "2026-08-19",
+    "details": "2026 年 6 月更名为 Synthetic（synthetic.new），没有免费档。旧域名 glhf.chat 现在持续返回 Cloudflare 522 错误。",
+    "description": "已停止：Glhf.chat 于 2026-06-07 更名为 Synthetic（synthetic.new）。Synthetic 当前定价没有免费档（每月 30 美元订阅，或只按用量）。旧域名 glhf.chat 本身现在持续返回 Cloudflare 522（源站不可达）。原先的收录：通过 OpenAI 兼容 API 为开源模型提供免费无服务器推理。",
+    "website": "https://glhf.chat/"
+  },
+  {
+    "name": "Nscale",
+    "ended": "2026 年 8 月之前 / 日期不详",
+    "details": "",
+    "description": "Nscale 是一家 GPU 云，有无服务器、按 token 付费的推理 API。现在开始使用意味着用信用卡至少充入 5 美元；Nscale 只说早期用户可能有资格获得免费积分。没有普遍的免费档。",
+    "website": "https://www.nscale.com/product/inference"
+  },
+  {
+    "name": "Lepton AI",
+    "ended": "2026 年 8 月之前 / 日期不详",
+    "details": "",
+    "description": "已停止：Lepton AI 于 2025 年被 NVIDIA 收购，并入 NVIDIA DGX Cloud Lepton，那是一个 GPU 市场，不再是下面描述的同一个开发者 API 产品。API 端点已无法解析。保留在此供对照；可以改看 NVIDIA NIM。原先的收录：面向开发者的平台，用来构建 AI 应用。为 Llama、Mistral 和 Stable Diffusion 等开源模型提供简单、标准的 API，并自动扩缩。",
+    "website": "https://www.lepton.ai/"
+  },
+  {
+    "name": "Kluster.ai",
+    "ended": "2026 年 8 月之前 / 日期不详",
+    "details": "",
+    "description": "已停止：kluster.ai 于 2026 年关闭 API，团队转到一家新公司 MITO 做 AI 视频。kluster.ai 网站现在只显示一封告别通知。API 端点已无法解析。仅保留供对照。原先的收录：面向 LLM 的免费批量推理 API。针对高吞吐批处理优化，支持 Llama、Mistral、DeepSeek 等。适合零成本的大批量文本处理。",
+    "website": "https://kluster.ai/"
+  },
+  {
+    "name": "GitHub Models",
+    "ended": "2026 年 8 月之前 / 日期不详",
+    "details": "",
+    "description": "通过 GitHub 的模型市场免费使用 GPT-4o、Llama、Mistral 等。需要 GitHub 账号。限额因 Copilot 档位而异。",
+    "website": "https://github.com/marketplace/models"
+  },
+  {
+    "name": "Coze",
+    "ended": "2026 年 8 月之前 / 日期不详",
+    "details": "",
+    "description": "字节跳动用来构建 AI 机器人和智能体的平台，有 API 可以调用你构建的机器人。2026 年 11 月未能核验它的定价和模型页面，因此列出的模型（GPT-4o、Gemini 1.5 Pro）很可能已经过时。依赖之前请查看 coze.com。",
+    "website": "https://www.coze.com/"
+  },
+  {
+    "name": "Chutes.ai",
+    "ended": "2026 年 8 月之前 / 日期不详",
+    "details": "",
+    "description": "用 GPU 为开源模型提供免费推理。Chutes 在捐赠的和闲置的 GPU 容量上运行模型，真正免费地提供 Llama 3.1、DeepSeek 等模型。",
+    "website": "https://chutes.ai/"
+  }
+]

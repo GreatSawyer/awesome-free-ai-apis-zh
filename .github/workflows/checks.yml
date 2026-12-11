@@ -1,0 +1,46 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "23 4 1 * *"   # monthly link check
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data
+        run: python scripts/validate.py
+      - name: Generated files are up to date
+        run: python scripts/build.py --check
+      - name: Examples compile
+        run: python -m py_compile examples/python/*.py scripts/*.py
+
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --accept 200,206,301,302,401,403,405,429
+            --exclude "claude\.ai"
+            --exclude "x\.com"
+            --exclude "img\.shields\.io"
+            --exclude "localhost"
+            --exclude "\{account_id\}"
+            "./**/*.md"
+          fail: false

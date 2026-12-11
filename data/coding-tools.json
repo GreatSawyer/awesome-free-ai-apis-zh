@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Claude Code",
+    "category": "编程助手",
+    "kind": "命令行",
+    "website": "https://code.claude.com/docs/en/overview",
+    "how": "需要 Anthropic Messages API（/v1/messages），不是 OpenAI Chat Completions。使用带原生 Anthropic 端点的提供商（OpenRouter、Z.AI、FreeInference、本地 Ollama、LM Studio），或在只支持 OpenAI 的提供商前面加一个转换代理（LiteLLM、claude-code-router）。务必设置 ANTHROPIC_MODEL。",
+    "config": "export ANTHROPIC_BASE_URL=<Anthropic 兼容 URL>; export ANTHROPIC_AUTH_TOKEN=<密钥>; export ANTHROPIC_MODEL=<模型 id>  （例如 Z.AI：https://api.z.ai/api/anthropic + glm-4.7-flash）"
+  },
+  {
+    "name": "Codex CLI",
+    "category": "编程助手",
+    "kind": "命令行",
+    "website": "https://github.com/openai/codex",
+    "how": "在 ~/.codex/config.toml 里加一个提供商块，wire_api = \"chat\"。",
+    "config": "~/.codex/config.toml"
+  },
+  {
+    "name": "Cursor",
+    "category": "编程助手",
+    "kind": "IDE",
+    "website": "https://cursor.com",
+    "how": "设置 > Models > 打开「Override OpenAI Base URL」，粘贴提供商的 base URL 和密钥，再用模型 ID 添加模型（例如 Groq 的 https://api.groq.com/openai/v1 + openai/gpt-oss-120b）。一次只能启用一个自定义 base URL；补全仍然使用 Cursor 的模型。",
+    "config": "Settings > Models"
+  },
+  {
+    "name": "OpenCode",
+    "category": "编程助手",
+    "kind": "命令行",
+    "website": "https://opencode.ai",
+    "how": "使用 /connect，或按提供商设置环境变量（例如 GROQ_API_KEY、GOOGLE_API_KEY）。",
+    "config": "/connect 或环境变量"
+  },
+  {
+    "name": "LangChain (Python)",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://docs.langchain.com/oss/python/langchain/overview",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install langchain-openai"
+  },
+  {
+    "name": "LangChain.js",
+    "category": "框架 / 应用",
+    "kind": "JavaScript / TypeScript",
+    "website": "https://docs.langchain.com/oss/javascript/langchain/overview",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "npm install @langchain/openai"
+  },
+  {
+    "name": "LlamaIndex",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://www.llamaindex.ai",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install llama-index-llms-openai-like"
+  },
+  {
+    "name": "CrewAI",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://www.crewai.com",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install crewai"
+  },
+  {
+    "name": "Pydantic AI",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://pydantic.dev/docs/ai/overview/",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install pydantic-ai"
+  },
+  {
+    "name": "OpenAI Agents SDK",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://openai.github.io/openai-agents-python/",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install openai-agents"
+  },
+  {
+    "name": "Vercel AI SDK",
+    "category": "框架 / 应用",
+    "kind": "JavaScript / TypeScript",
+    "website": "https://ai-sdk.dev",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "npm install ai @ai-sdk/openai-compatible"
+  },
+  {
+    "name": "LiteLLM",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://www.litellm.ai",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install litellm"
+  },
+  {
+    "name": "Agno",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://www.agno.com",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install agno openai"
+  },
+  {
+    "name": "smolagents (Hugging Face)",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://huggingface.co/docs/smolagents",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install smolagents openai"
+  },
+  {
+    "name": "DSPy",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://dspy.ai/current/",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install dspy"
+  },
+  {
+    "name": "Google ADK",
+    "category": "框架 / 应用",
+    "kind": "Python",
+    "website": "https://adk.dev/",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "pip install google-adk litellm"
+  },
+  {
+    "name": "n8n",
+    "category": "框架 / 应用",
+    "kind": "无代码",
+    "website": "https://n8n.io",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "仅在设置中"
+  },
+  {
+    "name": "Dify",
+    "category": "框架 / 应用",
+    "kind": "无代码",
+    "website": "https://dify.ai",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "仅在设置中"
+  },
+  {
+    "name": "Open WebUI",
+    "category": "框架 / 应用",
+    "kind": "无代码",
+    "website": "https://openwebui.com",
+    "how": "把 OpenAI 兼容客户端指向任意免费提供商的 base URL，并填上它的密钥和一个免费模型 ID。",
+    "config": "仅在设置中"
+  }
+]
